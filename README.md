@@ -1,8 +1,8 @@
 # Spot the Difference — Ember Edition
 
-![make.fun](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)
-![rank](https://make.fun/badge/ghalydongdong/spot-the-difference-ember/rank.svg)
-![reward](https://make.fun/badge/ghalydongdong/spot-the-difference-ember/reward.svg)
+[![make.fun](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/ghalydongdong/spot-the-difference-ember/rank.svg)
+![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/ghalydongdong/spot-the-difference-ember/reward.svg)
 
 A complete, original spot-the-difference game in plain canvas — no libraries, no network, no build step.
 
